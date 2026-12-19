@@ -14,7 +14,7 @@
 * Paul Stadig.**Clojure Polymorphism**: Nov 15, 2019
 * Ivan Grishaev.**Clojure Extended: Java interop**: Aug 31, 2018
 * [Russ Olsen.**Getting Clojure**: May 19, 2018](../codes/getting-clojure/GettingClojure.md)
-* [Alex Miller, Stuart Halloway, Aaron Bedra.**Programming Clojure 3rd edition**: Feb 21, 2018](../codes/programming-clojure/ProgrammingClojure.md)
+* [Alex Miller, Stuart Halloway, Aaron Bedra.**Programming Clojure 3rd edition**: Feb 21, 2018](../codes/programming-clojure/ProgrammingClojure.md) - v1.9
 * Anuj Kumar.**Microservices with Clojure**: Jan 25, 2018
 * Mark McDonnell.**Quick Clojure: Effective Functional Programming**: Aug 23, 2017
 * [Andrey Antukh, Alejandro Gómez.**ClojureScript Unraveled**: Jul 25, 2016](https://funcool.github.io/clojurescript-unraveled/): version 8,
@@ -43,6 +43,6 @@
 * Ryan Kelker.**Clojure for Domain-specific Languages**: Dec 18, 2013
 * Michael Bevilacqua-Linn.**Functional Programming Patterns in Scala and Clojure**: Nov 2, 2013
 * [Stuart Sierra, Luke VanderHart.**ClojureScript: Up and Running**: Nov 10, 2012](./ClojureScriptUpandRunning.md)
-* [Chas Emerick, Brian Carper, Christophe Grand.**Clojure Programming**: Apr 22, 2012](../codes/clojure-programming/ClojureProgramming.md)
+* [Chas Emerick, Brian Carper, Christophe Grand.**Clojure Programming**: Apr 22, 2012](../codes/clojure-programming/ClojureProgramming.md) - v1.3.0
 * Stefan Kamphausen, Tim Oliver Kaiser.**Clojure**: Sep 20, 2010
 * Luke VanderHart, Stuart Sierra.**Practical Clojure**: Jun 1, 2010

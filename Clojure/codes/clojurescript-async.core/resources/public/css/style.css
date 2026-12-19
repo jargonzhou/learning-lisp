@@ -1,0 +1,27 @@
+/* some style */
+html,
+body {
+    height: 100%;
+}
+
+#canvas {
+    height: 100%;
+}
+
+/* wizard */
+label {
+    display: block;
+    width: 8em;
+    clear: left;
+    float: left;
+    text-align: right;
+    margin-right: 3pt;
+}
+
+input {
+    display: block;
+}
+
+.step {
+    display: none;
+}

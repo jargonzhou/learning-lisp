@@ -12,6 +12,10 @@ Features
 - CLJS REPL
 - Code splitting (via `:modules`)
 
+shadow-cljs is composed of 2 parts:
+- The [shadow-cljs](https://clojars.org/thheller/shadow-cljs) Clojure library which handles all the actual work.
+- The [shadow-cljs](https://www.npmjs.com/package/shadow-cljs) npm package which provides a convenient interface for running most of the build functionality directly from command line.
+
 # Setup
 
 ```shell

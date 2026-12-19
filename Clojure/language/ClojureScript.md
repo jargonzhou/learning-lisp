@@ -31,7 +31,7 @@ Version:
 * REPL and Evaluation Environments
 * Advanced Compilation
 * Bootstrapping the Compiler
-* Google Closure Library
+* Google Closure Library: Closure Library has been archived 2024-08-01.
 * Source Maps
 * JavaScript Module Support (Alpha)
 * JavaScript Library Preprocessing
